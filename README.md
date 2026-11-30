@@ -1,5 +1,13 @@
 # E-commerce Sales Analysis Dashboard | Power BI
 
+
+<p align="center">
+  <img src="Screenshot/image.png" alt="E-commerce Sales Dashboard" width="100%">
+</p>
+
+## Project Overview
+
+This project presents an interactive **E-commerce Sales Analysis Dashboard** built using Microsoft Power BI.
 ## Project Overview
 
 This project presents an interactive **E-commerce Sales Analysis Dashboard** built using Microsoft Power BI. The primary objective is to analyze sales performance, understand customer purchasing behavior, monitor product performance, and identify business growth opportunities through data-driven insights.
